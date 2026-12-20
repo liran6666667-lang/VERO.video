@@ -1,5 +1,14 @@
 # VERO 视频修复
 
+| 平台 | 下载 | 使用说明 |
+| --- | --- | --- |
+| Apple 芯片 Mac · macOS 13.3+ | [Mac 安装包 DMG](https://github.com/liran6666667-lang/VERO.video/releases/download/v1.0/VERO-Video-1.0-Mac-Apple-Silicon.dmg) | [Mac 使用说明与源码](macOS/README.md) |
+| Windows 10/11 x64 | [Windows 安装包 EXE](https://github.com/liran6666667-lang/VERO.video/releases/download/v1.0/VERO-1.0-x64.exe) | [Windows 源码包](VERO_1.0_Source.zip) |
+
+Mac 版使用 Core ML 在本机运行标准和轻量两套模型，沿用原版操作界面。打开 DMG 后将「VERO 视频修复」拖入「应用程序」。当前为本地签名构建，未经 Apple 公证。
+
+## Windows 版
+
 一款 Windows 本地AI视频修复工具。支持任意输入分辨率，
 可把素材输出为 1080P、2K、4K 或保持原分辨率，保持
 原帧率输出 H.264 MP4 或 MOV。固定档按画面横竖方向等比适配，不拉伸、不裁切；
