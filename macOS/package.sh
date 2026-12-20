@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 d="$(cd "$1" && pwd -P)"
 mkdir -p dist
-name=VERO-Video-1.0-Mac-Apple-Silicon.dmg
+name=VERO-1.0-Mac.dmg
 codesign --verify --strict --deep "$d/release/VERO 视频修复.app"
 swiftc -module-cache-path "$d/swift" macOS/Tools/Disk.swift -o "$d/disk"
 "$d/disk" "$d"

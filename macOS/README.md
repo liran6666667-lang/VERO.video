@@ -1,10 +1,18 @@
 # VERO 视频修复 1.0 · Mac
 
-[下载 Apple 芯片版 DMG](https://github.com/liran6666667-lang/VERO.video/releases/download/v1.0/VERO-Video-1.0-Mac-Apple-Silicon.dmg) · [查看全部附件](https://github.com/liran6666667-lang/VERO.video/releases/tag/v1.0)
+[下载 Apple 芯片版 DMG](https://github.com/liran6666667-lang/VERO.video/releases/download/v1.0/VERO-1.0-Mac.dmg) · [SHA-256 校验文件](VERO-1.0-Mac.dmg.sha256) · [查看全部附件](https://github.com/liran6666667-lang/VERO.video/releases/tag/v1.0)
 
 支持 Apple 芯片 Mac，部署目标为 macOS 13.3 或更高版本。实测环境为 Apple M4、16 GB 内存、macOS 15.7.3。
 
 打开 DMG，把「VERO 视频修复」拖到右侧的「应用程序」文件夹。视频版与 VERO 图片版使用独立的名称和应用标识，可同时安装。本构建采用本地临时签名，未经 Apple Developer ID 签名或公证。若系统拦截，请核对文件来源和 SHA-256，确认可信后按系统提示操作。
+
+### 检查安装包
+
+DMG 约 35.5 MiB。应用内的标准模型约 32.63 MiB，轻量模型约 2.39 MiB，均为完整的 Core ML 模型。安装后无需联网下载权重。终端中可运行以下命令核对安装包，预期 SHA-256 为 `04a54ff75180d471e7afcfa87c1dceb3209ae1202ce66e4400bafd5fdb47c588`。
+
+```bash
+shasum -a 256 ~/Downloads/VERO-1.0-Mac.dmg
+```
 
 ## 使用
 
